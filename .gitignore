@@ -2,3 +2,5 @@
 .env
 __pycache__/
 .ipynb_checkpoints/
+local_bike_share.db
+
